@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.26.7](https://github.com/k1LoW/grpcstub/compare/v0.26.6...v0.26.7) - 2027-01-01
+
+### Other Changes
+- chore(deps): bump the dependencies group across 1 directory with 8 updates by @dependabot[bot] in https://github.com/k1LoW/grpcstub/pull/230
+- chore(deps): bump the dependencies group with 3 updates by @dependabot[bot] in https://github.com/k1LoW/grpcstub/pull/232
+
 ## [v0.26.6](https://github.com/k1LoW/grpcstub/compare/v0.26.5...v0.26.6) - 2026-11-18
 
 ### Other Changes
